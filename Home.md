@@ -1,34 +1,35 @@
-Welcome to the Mocha wiki!
+# Welcome to the My Mocha wiki Page!
 
+
+***
 
 1.Install the node
 
 2.Install the npm packages
 * mocha
-* Chai(for assert,expect,should based assertations)
-* Typescript(If typescript needed)
-    * ts-node (typescript support for node)
-    * @types/mocha(Typescript definitions for mocha)
-    * @types/chai(Typescript definitions for mocha)
+* chai _(for assert,expect,should based assertations)_
+* Typescript _(If Typescript needed)_
+    * ts-node  _(Typescript support for node)_
+    * @types/mocha _(Typescript definitions for mocha)_
+    * @types/chai _(Typescript definitions for mocha)_
 
-3.Add package.json 
-  `{
-  "name": "mochademo",
-  "version": "0.0.1",
-  "private": true,
-  "dependencies": {
-    "chai": "^4.1.2",
-    "mocha": "^3.5.3" ,
-    "typescript":"^2.5.2",
-    "ts-node":"^3.3.0",
-    "@types/mocha" :"^2.2.43",
-    "@types/chai":"^4.0.4"
-  },
-  "scripts": {
-    "test": "mocha -r ts-node/register testsForTS.ts"   
-
+3.Add the test script in [package.json](https://github.com/pksivanantham/Mocha/blob/master/package.json) 
+  `  "scripts": {
+    "test": "mocha"   
   }
-}`
+`
+
+For Typescript `"scripts": {
+    "test": "mocha -r ts-node/register typescript_filename.ts"   
+  }`
+ [example](https://github.com/pksivanantham/Mocha/blob/4b2dee224c30ddf4beabfdc104d0a303d5f1462d/package.json#L14)
+
+
+4.open the command line run the following command to run the test
+`npm test`
+
+_Tips:_ For Compiling the Typescript files `tsc typescript_filename.ts`
+
 
 
 
